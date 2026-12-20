@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Prescribed dependency cycles in irreducible biquadratic forms. Extending Chen and Chen’s arrays for Qi, Cui and Xu’s long-cycle question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/qi-cui-xu-2026-open-problem-2?version=1"
+license: "CC-BY-4.0"

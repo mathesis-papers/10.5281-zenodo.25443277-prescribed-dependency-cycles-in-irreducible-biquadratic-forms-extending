@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 80940,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d39a6916ba5e03f6fad89272a8a7cc45c53ce6078f1d84456a0948a572abb7f1",
+      "sha256": "d39a6916ba5e03f6fad89272a8a7cc45c53ce6078f1d84456a0948a572abb7f1"
+    },
+    "source": {
+      "bytes": 6998,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2490169026d61e7722a518115ed7ea3a74a52ea6f9d261b659956a3d76b43906",
+      "sha256": "2490169026d61e7722a518115ed7ea3a74a52ea6f9d261b659956a3d76b43906"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend examples implicit in Chen and Chen's arrays (arXiv:2609.11093v1, Figs. 3–4, 10 September 2026) to answer Qi, Cui and Xu's Open Problem 2 (Mathematics 14 (2026), 3052, §9, p. 19) affirmatively for every nonempty finite list of cycle lengths at least three. A maximum rectangle-free base supports all the cycles at once, with each arc present in both directions. Alternating signs let even cycles reuse columns, and a determinant forces full real bilinear sum-of-squares rank. A separate construction gives a single directed cycle with no reverse arcs.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuadraticForms/QiCuiXuLongCycles.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 80940,
+      "sha256": "d39a6916ba5e03f6fad89272a8a7cc45c53ce6078f1d84456a0948a572abb7f1",
+      "url": "/api/v1/collected-papers/qi-cui-xu-2026-open-problem-2/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T08:22:42.014499323Z",
+    "record": "qi-cui-xu-2026-open-problem-2",
+    "repository_name": "10.5281-zenodo.25443277-prescribed-dependency-cycles-in-irreducible-biquadratic-forms-extending",
+    "source": {
+      "bytes": 6998,
+      "sha256": "2490169026d61e7722a518115ed7ea3a74a52ea6f9d261b659956a3d76b43906",
+      "url": "/api/v1/collected-papers/qi-cui-xu-2026-open-problem-2/files/source?version=1"
+    },
+    "title": "Prescribed dependency cycles in irreducible biquadratic forms. Extending Chen and Chen’s arrays for Qi, Cui and Xu’s long-cycle question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T08:22:42.014499323Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "qi-cui-xu-2026-open-problem-2"
+  }
+}

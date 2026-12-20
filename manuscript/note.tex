@@ -1,0 +1,191 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Prescribed dependency cycles in irreducible biquadratic forms. Extending Chen and Chen's arrays for Qi, Cui and Xu's long-cycle question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Bilinear sums of squares; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Prescribed dependency cycles in irreducible biquadratic forms\\[3pt]
+\large Extending Chen and Chen's arrays for Qi, Cui and Xu's long-cycle question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend examples implicit in Chen and Chen's arrays \cite[Figs.~3--4, 10 September 2026]{CC} to answer Qi, Cui and Xu's Open Problem~2 \cite[\S9, p.~19]{QCX} affirmatively for every nonempty finite list of cycle lengths at least three.
+A maximum rectangle-free base supports all the cycles at once, with each arc present in both directions.
+Alternating signs let even cycles reuse columns, and a determinant forces full real bilinear sum-of-squares rank.
+A separate construction gives a single directed cycle with no reverse arcs.\end{abstract}
+
+\section{The cycle question}
+
+\emph{Could longer cycles also be allowed while preserving irreducibility?}
+Qi, Cui and Xu \cite[p.~19]{QCX} pose this question after allowing complementary pairs in their acyclicity test. Their Theorem~1 resolves the pairs first and then follows the remaining dependencies in reverse topological order. We prescribe the cycle lengths over a maximum base. The rank proof uses two specializations of the column variables to separate the cyclic rows from the rest of the array.
+
+We use the conventions of \cite[\S2, pp.~4--5]{QCX}. An $m\times n$ array, $m\ge n\ge2$, carries single cells ($1$-edges, in $E_1$) and pairs of distinct cells ($2$-edges, in $E_2$). The cells they use are \emph{occupied}. Simplicity (S) means no cell is used twice. The associated form is
+\[
+ P_G(x,y)=\sum_{(i,j)\in E_1}x_i^2y_j^2+
+ \sum_{(i,j;s,t)\in E_2}(x_i y_j+x_s y_t)^2,
+ \qquad x\in\mathbb R^m,\quad y\in\mathbb R^n .
+\]
+Its SOS rank is the least number of squares of real bilinear forms summing to $P_G$. Equality with $|E_1|+|E_2|$ means \emph{irreducibility}. A $C_4$ is a rectangle of four $1$-edges. A $C_4$-free base $E_1$ of maximum size $z(m,n)$ makes the array \emph{limited}.
+
+A nondegenerate $2$-edge $e=(i,j;s,t)$ uses distinct rows and distinct columns. Its opposite cells are $(i,t)$ and $(s,j)$. The dependency graph has the nondegenerate $2$-edges as vertices. It has an arc $e\to f$ for $f\ne e$ if both opposite cells are occupied and $f$ uses at least one of them. If $f$ uses both, the pair is complementary.
+
+The forbidden event (W2) is a directed cycle after contracting complementary pairs and discarding their internal arcs. We retain the other three prohibitions. Event (W1) is a $C_4$, and (W2$'$) means that both opposite cells of some nondegenerate $2$-edge are $1$-edges. For (W3), take two edges with disjoint row sets and disjoint column sets, at least one a $2$-edge. The event occurs if all cells crossing the rows of either edge with the columns of the other are occupied.
+
+\newpage
+\section{Prescribing the cycles over a maximum base}
+
+Let $\sigma$ be a permutation of $K\ge3$ indices, all of whose cycles have length at least three. Write $L$ for the longest length and $O$ for the total number of indices in odd cycles. Use $n$ columns, two named $a,b$ and the others available as labels, where
+\[
+ n\ge 2+\max\{L,O\},\qquad N=\binom n2,\qquad m=N+K.
+\]
+Assign each index $i$ a label $c_i$ so that labels are distinct within each cycle and all indices in odd cycles have mutually distinct labels. The bound on $n$ lets us label the odd cycles first, then reuse labels on each even cycle independently.
+
+For each unordered pair of columns $\{s,t\}$ put two $1$-edges in a row $R_{st}$, in columns $s,t$. In each of $K$ additional rows $i$ put a $1$-edge in column $c_i$. Add the pairs
+\[
+ e_i=(i,a\,;\,\sigma(i),b).
+\]
+
+\begin{theorem}\label{main}
+This simple limited array avoids (W1), (W2$'$) and (W3). Its dependency graph consists exactly of the cycles of $\sigma$ with both orientations on each edge, without complementary pairs. Its real bilinear SOS rank is $2N+2K=2m$.
+\end{theorem}
+
+\begin{proof}
+Each column pair occurs in exactly one base row. In any $C_4$-free base with row degrees $d_r$ we have
+\[
+ |E_1|=\sum_r d_r\le m+\sum_r\binom{d_r}{2}\le m+N.
+\]
+Our $2N+K$ single cells attain the bound. Each of the new rows uses columns $a,b$ once each in pairs. The opposite cells of $e_i$ belong to $e_{\sigma^{-1}(i)}$ and $e_{\sigma(i)}$. These are distinct. All pairs share column $a$, and rows $i,\sigma(i)$ share only $a,b$. Thus a disjoint $1$-edge cannot have its column occupied in both rows, excluding (W3).
+
+Write an arbitrary representation with $r$ squares as
+\[
+ P_G=\left\|\sum_{p,s}v_{ps}x_p y_s\right\|^2,\qquad v_{ps}\in\mathbb R^r .
+\]
+Diagonal coefficients give unit vectors at occupied cells and zero elsewhere. Comparing coefficients with one repeated variable gives orthogonality along each row and column, since every pair is nondegenerate. For distinct rows $p,q$ and columns $s,t$, the coefficient of $x_p x_q y_s y_t$ gives
+\begin{equation}\label{rectangle}
+ \langle v_{ps},v_{qt}\rangle+\langle v_{pt},v_{qs}\rangle=0
+\end{equation}
+whenever neither diagonal is a selected pair.
+
+Call the cells in columns $a,b$ on the $K$ new rows and $R_{ab}$ the core. Put $u_i=v_{ia}$ and $w_i=v_{ib}$. On a cycle $C$ take $x_i=1$ for $i\in C$, with $y_a=1$, $y_b=-1$, and set all remaining variables to zero. Every displayed square vanishes, so
+\begin{equation}\label{balance}
+ \sum_{i\in C}(u_i-w_i)=0.
+\end{equation}
+If $C$ is even, take alternating signs $x_i=\epsilon_i$ on $C$ and change $y_b$ to $1$. Since $\epsilon_{\sigma(i)}=-\epsilon_i$, we also get
+\begin{equation}\label{alt}
+ \sum_{i\in C}\epsilon_i(u_i+w_i)=0.
+\end{equation}
+
+We show that the $2N+K-2$ occupied cells outside the core give orthonormal vectors perpendicular to it. For any comparison involving such a cell in different rows and columns, neither diagonal is a selected pair. By \eqref{rectangle}, only fully occupied rectangles need attention. Two pair-indexed rows share at most one column. A new row has columns $a,b,c_i$, so outside the core there are just two cases.
+
+\emph{One new row.} The rectangle uses rows $i,R_{dc_i}$ and columns $d,c_i$ with $d\in\{a,b\}$. Put $z=v_{R_{dc_i},c_i}$. Among the $u_j,w_j$ on the cycle containing $i$, only $v_{id}$ could have nonzero inner product with $z$. Indeed $R_{dc_i}$ misses the other core column and $c_i$ occurs only once on that cycle. Taking the inner product of \eqref{balance} with $z$ eliminates this exception. Equation~\eqref{rectangle} settles the other diagonal.
+
+\emph{Two new rows.} We must have $c_i=c_j=c$ and the columns are $c,d$ for $d=a$ or $b$. The rows lie in different cycles, at least one of them even. Take $j$ in an even cycle $C$ and put $z=v_{ic}$. For $\ell\in C$ other than $j$, the cell $(\ell,c)$ is empty, so $z$ is orthogonal to $u_\ell,w_\ell$. Equations \eqref{balance} and \eqref{alt} now make $z$ orthogonal to both $u_j-w_j$ and $u_j+w_j$. This settles one diagonal for each $d$, and \eqref{rectangle} gives the other.
+
+Column $a$ of the core gives $K+1$ orthonormal vectors. Suppose these span the core. Write $x$ for the vector of new row coordinates, $h=x_{R_{ab}}$, and $(Sx)_i=x_{\sigma(i)}$. Set $y_a=1$, $y_b=t$ and all other column and unused row variables to zero. The restricted form is
+\[
+ \|(I+tS)x\|^2+(1+t^2)h^2.
+\]
+In an orthonormal basis of the core span the coefficient map on $(x,h)$ is a square matrix $M(t)$ with affine entries. Comparing determinants of the Gram matrices gives
+\[
+ (\det M(t))^2=(1+t^2)(\det(I+tS))^2 .
+\]
+The right side equals one at zero and has a zero of odd multiplicity at $t=\mathrm i$, even if $\det(I+\mathrm iS)=0$. This contradicts the square on the left. For the general polynomial matrix criterion see Hanselka and Sinn \cite[Cor.~2.7, pp.~8--9]{HS}. Hence $r\ge (2N+K-2)+(K+2)=2N+2K$, attained by the displayed squares.
+\end{proof}
+
+\begin{corollary}\label{list}
+Any nonempty finite list of lengths at least three occurs in Theorem~\ref{main}. A single length $k$ needs at most $k+2$ columns. For even lengths at most $L$, $L+2$ columns suffice regardless of the number of cycles.
+\end{corollary}
+\begin{proof}
+Use disjoint permutation cycles of the listed lengths. In the last case $O=0$.
+\end{proof}
+
+\section{Two variants without the maximum condition}
+
+\paragraph{Two columns.}
+Lebedev's path extension \cite[Theorem~4.1, p.~9]{L} leaves two end cells empty. With indices modulo $k\ge3$, close the path on $k$ rows and add one further row $*$ with a single $1$-edge in column $a$. This gives
+\[
+ (x_* y_a)^2+\sum_{i=1}^k(x_i y_a+x_{i+1}y_b)^2 .
+\]
+The opposite cells give the same two neighbors as in Theorem~\ref{main}. Every edge meets column $a$, excluding (W3), and a single $1$-edge excludes (W1) and (W2$'$). At $(y_a,y_b)=(1,0)$ the form is the squared Euclidean norm in $k+1$ variables. Any $r$-square representation thus gives a linear isometry into $\mathbb R^r$, so the rank is $k+1$.
+
+Limitedness would prevent this in two columns. Every row of a maximum base meets a $1$-edge, since an empty row could receive one. Thus the two rows of a nondegenerate pair would each have a $1$-edge in the other column, triggering (W2$'$).
+
+\paragraph{A single directed cycle.}
+To remove even the reverse arcs, take columns $a,b_1,\ldots,b_k$, cyclic rows $1,\ldots,k$ and one blank row to ensure $m=n$. Use
+\[
+ E_1=\{(i,b_i):1\le i\le k\},\qquad
+ E_2=\{f_i=(i,a\,;\,i+1,b_i):1\le i\le k\}.
+\]
+The cells are distinct. The opposite cells of $f_i$ are a $1$-edge and the first half of $f_{i+1}$, giving exactly the forward arcs. Each cyclic row contains one $1$-edge. All $2$-edges share $a$, and rows $i,i+1$ share only $a,b_i$, so (W3) cannot occur. Setting $y_a=0$ leaves the $2k$ monomial squares on cells $(i,b_i),(i+1,b_i)$. Two columns share at most one occupied row for $k\ge3$. Thus every rectangle has an empty corner. The same coefficient comparison as in \eqref{rectangle} forces the $2k$ surviving unit vectors to be pairwise orthogonal. The rank is exactly $2k$.
+
+\section{Cycles in earlier arrays}
+
+The following examples are consequences of published arrays. Each source certifies the rank of its full display. Any subfamily of whole squares is again irreducible, since one could add the omitted squares to any shorter representation \cite[Lemma~2.3, p.~5]{L}. We give the deletions and the dependency calculation explicitly.
+
+\begin{corollary}\label{small}
+The subfamilies below are irreducible, avoid (W1), (W2$'$) and (W3), and contain the indicated cycles without complementary pairs. The third has a maximum base.
+\end{corollary}
+\begin{proof}
+Use the printed pair labels in the first three rows, with the original twenty-row seed in version~1 of \cite{CC}. For Lebedev number the pairs from one in order of appearance, converting his cell numbers to one-based row and column coordinates. Keep the singleton $(1,1)$ in the first two rows of the table, all singletons in the third, and only $(6,3)$ in the fourth. Each cycle returns to its first label.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Array & Retained pair labels & Cycle in order & Rank\\
+\midrule
+\cite[Fig.~3, p.~9]{CC}, $16\times4$ & $4,5,15,18,20,21$ & $5,20,18$ & $7$\\
+\cite[Fig.~4, p.~10]{CC}, $20\times4$ & $2,7,8,16,24,26$ & $7,8,16,24$ & $7$\\
+\cite[Fig.~4, p.~12]{CCQ}, $14\times6$ & $1,12,15,20,26$ & $12,26,20$ & $33$\\
+\cite[Prop.~5.7, p.~15]{L}, $16\times4$ & $4,5,13,14,17,19,20,21$ & $5,21,19,20,14,17$ & $9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here are details of the finite check. Mark the retained cells with their edge labels, using separate labels for singletons. For each nondegenerate pair read its two opposite entries. Skip the pair if either is blank. The two entries are always distinct and at least one is a pair label. Reading just the pair labels gives the listed cycles. For example, the third cycle gives respectively $\{1,26\}$, $\{15,20\}$ and $\{12\}$ as outgoing neighbors. For each pair and each other edge disjoint in rows and columns, count blank cells in the two cross products of their row and column sets. In each of the four arrays the count is always positive. The bases inherit (W1) avoidance. In the third array the $28$ singletons attain the bound
+$2|E_1|-3\cdot14\le\sum_r\binom{d_r}{2}\le15$,
+since $2d-3\le\binom d2$ for every nonnegative integer $d$. Heredity gives the ranks by counting retained squares.
+\end{proof}
+\newpage
+\section{Scope and related questions}
+
+These examples answer the existence question. Whether a given class of cycles always preserves irreducibility is a separate question. For the family requested in Open Problem~1 of \cite[p.~19]{QCX}, Qi, L\"ofberg and Chen \cite[Theorem~10, pp.~8--9]{QLC} give weak admissible limited arrays for $k\ge0$ with $2k+2$ pairs on $3k+5$ rows and three columns. Their complementary pair occupies both opposite cells, violating the original Condition~2. In fact, combining their Theorem~26 (p.~17) with Mar\'in's Theorem~A gives the gap found in \cite[pp.~4, 7]{M}. For $m\ge16$, the weak and original limited maxima differ by
+\[
+ z_{wL}(m,3)-z_L(m,3)=
+ \left\lfloor\frac{2m-4}{3}\right\rfloor-
+ \left\lfloor\frac{m-2}{2}\right\rfloor=m/6+O(1).
+\] For Open Problem~3, L\"ofberg and Qi \cite[Theorem~3.7 and Remark~3.9, pp.~7--11]{LQ} give a $5\times4$ example triggering (W3) with rank $13$, above the weak limited bound $12$.
+
+\paragraph{Formal scope.}
+In the linked \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuadraticForms/QiCuiXuLongCycles.lean}{Lean file}, \texttt{result} proves the existence assertion for every $k\ge3$ using the two-column family.
+The declaration \texttt{cyclic\_violates\_W2} characterizes its failure of acyclicity. The two-column obstruction follows from \texttt{limited\_row\_nonempty} and \texttt{two\_columns\_W2prime\_iff\_same\_column}. Theorem~\ref{main}, the exact arc descriptions and the forward cycle have written proofs. Corollary~\ref{small} uses finite cell checks and the cited rank results.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{QCX} L. Qi, C. Cui and Y. Xu, \emph{A weak condition for limited augmented Zarankiewicz numbers}, Mathematics \textbf{14} (2026), 3052.
+\href{https://doi.org/10.3390/math14173052}{doi:10.3390/math14173052}.
+\bibitem{CC} Z. Chen and Y. Chen, \emph{Recursive-line Zarankiewicz numbers with four columns}, \href{https://arxiv.org/abs/2609.11093v1}{arXiv:2609.11093v1} (2026).
+\bibitem{CCQ} Z. Chen, Y. Chen and L. Qi, \emph{Is the signed Zarankiewicz number the same as the recursive-line Zarankiewicz number?}, \href{https://arxiv.org/abs/2609.20071v1}{arXiv:2609.20071v1} (2026).
+\bibitem{HS} C. Hanselka and R. Sinn, \emph{Positive semidefinite univariate matrix polynomials}, \href{https://arxiv.org/abs/1707.08261v1}{arXiv:1707.08261v1} (2017).
+\bibitem{M} C. Mar\'in, \emph{Why three blocks? The limited augmented Zarankiewicz number in fixed width}, \href{https://doi.org/10.5281/zenodo.23860725}{doi:10.5281/zenodo.23860725} (2026).
+\bibitem{L} N. Lebedev, \emph{Asymptotic equivalence and exact values for second-order Zarankiewicz numbers}, \href{https://arxiv.org/abs/2610.05442v1}{arXiv:2610.05442v1} (2026).
+\bibitem{QLC} L. Qi, J. L\"ofberg and Y. Chen, \emph{Exact and asymptotic values for weak limited augmented Zarankiewicz numbers in the $m\times3$ case}, \href{https://arxiv.org/abs/2608.06050v3}{arXiv:2608.06050v3} (2026).
+\bibitem{LQ} J. L\"ofberg and L. Qi, \emph{Second order Zarankiewicz number}, \href{https://arxiv.org/abs/2608.30555v3}{arXiv:2608.30555v3} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
