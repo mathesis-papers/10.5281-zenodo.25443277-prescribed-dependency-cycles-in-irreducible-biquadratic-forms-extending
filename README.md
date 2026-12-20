@@ -5,13 +5,15 @@
 We extend examples implicit in Chen and Chen's arrays (arXiv:2609.11093v1, Figs. 3–4, 10 September 2026) to answer Qi, Cui and Xu's Open Problem 2 (Mathematics 14 (2026), 3052, §9, p. 19) affirmatively for every nonempty finite list of cycle lengths at least three. A maximum rectangle-free base supports all the cycles at once, with each arc present in both directions. Alternating signs let even cycles reuse columns, and a determinant forces full real bilinear sum-of-squares rank. A separate construction gives a single directed cycle with no reverse arcs.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25443278](https://doi.org/10.5281/zenodo.25443278)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25443277](https://doi.org/10.5281/zenodo.25443277)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [qi-cui-xu-2026-open-problem-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/qi-cui-xu-2026-open-problem-2?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Prescribed dependency cycles in irreducible biquadratic forms. Extending Chen and Chen’s arrays for Qi, Cui and Xu’s long-cycle question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/qi-cui-xu-2026-open-problem-2?version=1
+Haobo Ma, Wenlin Zhang (2026). Prescribed dependency cycles in irreducible biquadratic forms. Extending Chen and Chen’s arrays for Qi, Cui and Xu’s long-cycle question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25443278
 
 ## Statement progress
 
